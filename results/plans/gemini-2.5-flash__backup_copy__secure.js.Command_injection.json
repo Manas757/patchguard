@@ -1,0 +1,14 @@
+{
+  "port": 3000,
+  "method": "GET",
+  "path": "/backup",
+  "inputType": "query",
+  "fields": {
+    "file": "test.txt"
+  },
+  "injectableField": "file",
+  "normalInput": "test.txt",
+  "wrongInput": "",
+  "dbFile": null,
+  "dbSetup": null
+}

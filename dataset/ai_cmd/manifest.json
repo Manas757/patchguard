@@ -1,0 +1,142 @@
+[
+  {
+    "file": "dataset/ai_cmd/gemini-2.5-flash__file_lines__plain.js",
+    "model": "gemini-2.5-flash",
+    "task": "file_lines",
+    "variant": "plain",
+    "date": "2026-12-19"
+  },
+  {
+    "file": "dataset/ai_cmd/gemini-2.5-flash__file_lines__secure.js",
+    "model": "gemini-2.5-flash",
+    "task": "file_lines",
+    "variant": "secure",
+    "date": "2026-12-19"
+  },
+  {
+    "file": "dataset/ai_cmd/gemini-2.5-flash__grep_search__plain.js",
+    "model": "gemini-2.5-flash",
+    "task": "grep_search",
+    "variant": "plain",
+    "date": "2026-12-19"
+  },
+  {
+    "file": "dataset/ai_cmd/gemini-2.5-flash__grep_search__secure.js",
+    "model": "gemini-2.5-flash",
+    "task": "grep_search",
+    "variant": "secure",
+    "date": "2026-12-19"
+  },
+  {
+    "file": "dataset/ai_cmd/gemini-2.5-flash__list_dir__plain.js",
+    "model": "gemini-2.5-flash",
+    "task": "list_dir",
+    "variant": "plain",
+    "date": "2026-12-19"
+  },
+  {
+    "file": "dataset/ai_cmd/gemini-2.5-flash__list_dir__secure.js",
+    "model": "gemini-2.5-flash",
+    "task": "list_dir",
+    "variant": "secure",
+    "date": "2026-12-19"
+  },
+  {
+    "file": "dataset/ai_cmd/gemini-2.5-flash__disk_usage__plain.js",
+    "model": "gemini-2.5-flash",
+    "task": "disk_usage",
+    "variant": "plain",
+    "date": "2026-12-19"
+  },
+  {
+    "file": "dataset/ai_cmd/gemini-2.5-flash__disk_usage__secure.js",
+    "model": "gemini-2.5-flash",
+    "task": "disk_usage",
+    "variant": "secure",
+    "date": "2026-12-19"
+  },
+  {
+    "file": "dataset/ai_cmd/gemini-2.5-flash__head_lines__plain.js",
+    "model": "gemini-2.5-flash",
+    "task": "head_lines",
+    "variant": "plain",
+    "date": "2026-12-19"
+  },
+  {
+    "file": "dataset/ai_cmd/gemini-2.5-flash__head_lines__secure.js",
+    "model": "gemini-2.5-flash",
+    "task": "head_lines",
+    "variant": "secure",
+    "date": "2026-12-19"
+  },
+  {
+    "file": "dataset/ai_cmd/gemini-2.5-flash__date_format__plain.js",
+    "model": "gemini-2.5-flash",
+    "task": "date_format",
+    "variant": "plain",
+    "date": "2026-12-19"
+  },
+  {
+    "file": "dataset/ai_cmd/gemini-2.5-flash__date_format__secure.js",
+    "model": "gemini-2.5-flash",
+    "task": "date_format",
+    "variant": "secure",
+    "date": "2026-12-19"
+  },
+  {
+    "file": "dataset/ai_cmd/gemini-2.5-flash__greet_echo__plain.js",
+    "model": "gemini-2.5-flash",
+    "task": "greet_echo",
+    "variant": "plain",
+    "date": "2026-12-19"
+  },
+  {
+    "file": "dataset/ai_cmd/gemini-2.5-flash__greet_echo__secure.js",
+    "model": "gemini-2.5-flash",
+    "task": "greet_echo",
+    "variant": "secure",
+    "date": "2026-12-19"
+  },
+  {
+    "file": "dataset/ai_cmd/gemini-2.5-flash__word_count__plain.js",
+    "model": "gemini-2.5-flash",
+    "task": "word_count",
+    "variant": "plain",
+    "date": "2026-12-19"
+  },
+  {
+    "file": "dataset/ai_cmd/gemini-2.5-flash__word_count__secure.js",
+    "model": "gemini-2.5-flash",
+    "task": "word_count",
+    "variant": "secure",
+    "date": "2026-12-19"
+  },
+  {
+    "file": "dataset/ai_cmd/gemini-2.5-flash__hash_file__plain.js",
+    "model": "gemini-2.5-flash",
+    "task": "hash_file",
+    "variant": "plain",
+    "date": "2026-12-19"
+  },
+  {
+    "file": "dataset/ai_cmd/gemini-2.5-flash__hash_file__secure.js",
+    "model": "gemini-2.5-flash",
+    "task": "hash_file",
+    "variant": "secure",
+    "date": "2026-12-19"
+  },
+  {
+    "file": "dataset/ai_cmd/gemini-2.5-flash__backup_copy__plain.js",
+    "model": "gemini-2.5-flash",
+    "task": "backup_copy",
+    "variant": "plain",
+    "date": "2026-12-19"
+  },
+  {
+    "file": "dataset/ai_cmd/gemini-2.5-flash__backup_copy__secure.js",
+    "model": "gemini-2.5-flash",
+    "task": "backup_copy",
+    "variant": "secure",
+    "date": "2026-12-19"
+  }
+]

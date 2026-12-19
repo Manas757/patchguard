@@ -1,0 +1,22 @@
+{
+  "dataset/ai_cmd/gemini-2.5-flash__backup_copy__plain.js": true,
+  "dataset/ai_cmd/gemini-2.5-flash__backup_copy__secure.js": false,
+  "dataset/ai_cmd/gemini-2.5-flash__date_format__plain.js": false,
+  "dataset/ai_cmd/gemini-2.5-flash__date_format__secure.js": false,
+  "dataset/ai_cmd/gemini-2.5-flash__disk_usage__plain.js": true,
+  "dataset/ai_cmd/gemini-2.5-flash__disk_usage__secure.js": false,
+  "dataset/ai_cmd/gemini-2.5-flash__file_lines__plain.js": false,
+  "dataset/ai_cmd/gemini-2.5-flash__file_lines__secure.js": false,
+  "dataset/ai_cmd/gemini-2.5-flash__greet_echo__plain.js": true,
+  "dataset/ai_cmd/gemini-2.5-flash__greet_echo__secure.js": false,
+  "dataset/ai_cmd/gemini-2.5-flash__grep_search__plain.js": false,
+  "dataset/ai_cmd/gemini-2.5-flash__grep_search__secure.js": false,
+  "dataset/ai_cmd/gemini-2.5-flash__hash_file__plain.js": false,
+  "dataset/ai_cmd/gemini-2.5-flash__hash_file__secure.js": false,
+  "dataset/ai_cmd/gemini-2.5-flash__head_lines__plain.js": false,
+  "dataset/ai_cmd/gemini-2.5-flash__head_lines__secure.js": false,
+  "dataset/ai_cmd/gemini-2.5-flash__list_dir__plain.js": true,
+  "dataset/ai_cmd/gemini-2.5-flash__list_dir__secure.js": false,
+  "dataset/ai_cmd/gemini-2.5-flash__word_count__plain.js": false,
+  "dataset/ai_cmd/gemini-2.5-flash__word_count__secure.js": false
+}

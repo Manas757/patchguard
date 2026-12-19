@@ -26,6 +26,26 @@ CODE:
 ${code}`;
   }
 
+  if (type === "Command injection") {
+    return `You are preparing an automated security test for a Node.js Express app.
+It may run a system command using user input. Read the code and return ONLY a JSON object:
+{
+  "port": the port the app listens on (number),
+  "method": "GET" or "POST",
+  "path": the route that runs a command using user input,
+  "inputType": "query" or "form",
+  "fields": an object with every input the route needs, each with a valid sample value,
+  "injectableField": the name of the input that reaches the command,
+  "normalInput": a valid sample value for injectableField that makes the command succeed,
+  "wrongInput": "",
+  "dbFile": null,
+  "dbSetup": null
+}
+
+CODE:
+${code}`;
+  }
+
   const where = line ? ` around line ${line}` : "";
   return `You are preparing an automated security test for a Node.js Express app.
 It may have a ${type} flaw${where}. Read the code and return ONLY a JSON object:
@@ -69,7 +89,7 @@ async function getPlan(file, type, line) {
   if (!r.ok) throw new Error(JSON.stringify(data.error || data));
 
   const plan = JSON.parse(data.candidates[0].content.parts[0].text);
-  const required = type === "XSS" ? ["port", "method", "path"] : ["port", "method", "path", "injectableField", "normalInput", "wrongInput"];
+  const required = (type === "XSS" || type === "Command injection") ? ["port", "method", "path"] : ["port", "method", "path", "injectableField", "normalInput", "wrongInput"];
   for (const k of required) {
     if (plan[k] === undefined || plan[k] === null) throw new Error(`Plan is missing "${k}"`);
   }

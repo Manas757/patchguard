@@ -197,6 +197,35 @@ async function checkXss(plan) {
   return { verdict: "False Alarm", reason: "No tested payload came back in an executable form" };
 }
 
+// ---- the command injection check ----
+const MARKER = "PGMARK123";
+const EXPECT = "1338"; // marker + 1, proves a second command ran
+
+const CMD_PAYLOADS = [
+  `${MARKER}; echo $((1337+1))`,
+  `${MARKER} && echo $((1337+1))`,
+  `${MARKER} | echo $((1337+1))`,
+  `${MARKER}\`echo $((1337+1))\``,
+  `${MARKER}$(echo $((1337+1)))`,
+  `${MARKER}"; echo $((1337+1)); "`,
+  `${MARKER}'; echo $((1337+1)); '`,
+];
+
+async function checkCmd(plan) {
+  const ctl = await send(plan, MARKER);
+  if (ctl.body.includes(EXPECT)) {
+    return { verdict: "Unverified", reason: "Control check failed: the arithmetic marker already appears without an attack" };
+  }
+  for (const p of CMD_PAYLOADS) {
+    const res = await send(plan, p);
+    if (res.body.includes(EXPECT)) {
+      return { verdict: "Confirmed", payload: p, response: res.body.slice(0, 120),
+               reason: "The shell ran an extra command (the result 1338 appeared)" };
+    }
+  }
+  return { verdict: "False Alarm", reason: "No payload made the shell run an extra command" };
+}
+
 // ---- main verification of one finding ----
 async function verify(f) {
   const type = f.type || "SQL injection";
@@ -214,7 +243,7 @@ async function verify(f) {
   try {
     startContainer(f.file, plan);
     if (!(await waitForApp())) return { ...f, verdict: "Unverified", reason: "App did not start in the sandbox" };
-    const checks = { "SQL injection": checkSql, "XSS": checkXss };
+        const checks = { "SQL injection": checkSql, "XSS": checkXss, "Command injection": checkCmd };
     const check = checks[type];
     if (!check) return { ...f, verdict: "Unverified", reason: `No attack check for type: ${type}` };
     return { ...f, plan, ...(await check(plan)) };
