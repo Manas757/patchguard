@@ -12,11 +12,16 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const RULES = {
   "SQL injection":
     "Use parameterised queries (placeholders such as ?) so user input is never part of the SQL text.",
+    
   XSS:
     "Escape all user input before putting it into HTML, including inside attributes (escape & < > \" and '). " +
     "For any user-supplied URL used in a link, accept only http: and https: URLs (parse it with new URL). " +
     "For any user input placed in a style attribute, validate it against a strict allow-list or pattern. " +
     "Do not trust variable names such as 'safe...': check what the code really does.",
+
+  "Command injection":
+    "Replace any shell-based execution (exec, execSync, or spawn/execFile with shell:true) with execFile or spawn passing arguments as a separate array and no shell. " +
+    "Never build a command by joining strings. If a file name or path is involved, also keep it inside the intended folder (resolve it and check it starts with the allowed base directory).",
 };
 
 async function askLLM(code, type, reason) {

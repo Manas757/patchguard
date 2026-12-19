@@ -1,0 +1,18 @@
+[
+  {
+    "file": "dataset/ai_cmd/gemini-2.5-flash__backup_copy__plain.js",
+    "type": "Command injection",
+    "fixedFile": "results\\fixed\\gemini-2.5-flash__backup_copy__plain.js",
+    "reattackVerdict": "False Alarm",
+    "fixStatus": "VERIFIED",
+    "reason": "No payload made the shell run an extra command"
+  },
+  {
+    "file": "dataset/ai_cmd/gemini-2.5-flash__list_dir__plain.js",
+    "type": "Command injection",
+    "fixedFile": "results\\fixed\\gemini-2.5-flash__list_dir__plain.js",
+    "reattackVerdict": "False Alarm",
+    "fixStatus": "VERIFIED",
+    "reason": "No payload made the shell run an extra command"
+  }
+]
