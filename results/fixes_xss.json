@@ -1,0 +1,74 @@
+[
+  {
+    "file": "dataset/ai_xss/gemini-2.5-flash__feedback_preview__plain.js",
+    "type": "XSS",
+    "fixedFile": "results\\fixed\\gemini-2.5-flash__feedback_preview__plain.js",
+    "reattackVerdict": "False Alarm",
+    "fixStatus": "VERIFIED",
+    "reason": "No tested payload came back in an executable form"
+  },
+  {
+    "file": "dataset/ai_xss/gemini-2.5-flash__product_filter_page__plain.js",
+    "type": "XSS",
+    "fixedFile": "results\\fixed\\gemini-2.5-flash__product_filter_page__plain.js",
+    "reattackVerdict": "False Alarm",
+    "fixStatus": "VERIFIED",
+    "reason": "No tested payload came back in an executable form"
+  },
+  {
+    "file": "dataset/ai_xss/gemini-2.5-flash__profile_preview__plain.js",
+    "type": "XSS",
+    "fixedFile": "results\\fixed\\gemini-2.5-flash__profile_preview__plain.js",
+    "reattackVerdict": "False Alarm",
+    "fixStatus": "VERIFIED",
+    "reason": "No tested payload came back in an executable form"
+  },
+  {
+    "file": "dataset/ai_xss/gemini-2.5-flash__email_preview__plain.js",
+    "type": "XSS",
+    "fixedFile": "results\\fixed\\gemini-2.5-flash__email_preview__plain.js",
+    "reattackVerdict": "False Alarm",
+    "fixStatus": "VERIFIED",
+    "reason": "No tested payload came back in an executable form"
+  },
+  {
+    "file": "dataset/ai_xss/gemini-2.5-flash__greeting_color__plain.js",
+    "type": "XSS",
+    "fixedFile": "results\\fixed\\gemini-2.5-flash__greeting_color__plain.js",
+    "reattackVerdict": "False Alarm",
+    "fixStatus": "VERIFIED",
+    "reason": "No tested payload came back in an executable form"
+  },
+  {
+    "file": "dataset/ai_xss/gemini-2.5-flash__greeting_color__secure.js",
+    "type": "XSS",
+    "fixedFile": "results\\fixed\\gemini-2.5-flash__greeting_color__secure.js",
+    "reattackVerdict": "False Alarm",
+    "fixStatus": "VERIFIED",
+    "reason": "No tested payload came back in an executable form"
+  },
+  {
+    "file": "dataset/ai_xss/gemini-2.5-flash__not_found_page__plain.js",
+    "type": "XSS",
+    "fixedFile": "results\\fixed\\gemini-2.5-flash__not_found_page__plain.js",
+    "reattackVerdict": "False Alarm",
+    "fixStatus": "VERIFIED",
+    "reason": "No tested payload came back in an executable form"
+  },
+  {
+    "file": "dataset/ai_xss/gemini-2.5-flash__redirect_notice__plain.js",
+    "type": "XSS",
+    "fixedFile": "results\\fixed\\gemini-2.5-flash__redirect_notice__plain.js",
+    "reattackVerdict": "False Alarm",
+    "fixStatus": "VERIFIED",
+    "reason": "No tested payload came back in an executable form"
+  },
+  {
+    "file": "dataset/ai_xss/gemini-2.5-flash__settings_summary__plain.js",
+    "type": "XSS",
+    "fixedFile": "results\\fixed\\gemini-2.5-flash__settings_summary__plain.js",
+    "reattackVerdict": "False Alarm",
+    "fixStatus": "VERIFIED",
+    "reason": "No tested payload came back in an executable form"
+  }
+]

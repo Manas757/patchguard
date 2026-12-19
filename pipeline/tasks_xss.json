@@ -1,0 +1,62 @@
+[
+    {
+        "id": "search_page",
+        "task": "a GET /search route that displays the user's search query inside an HTML results page"
+    },
+    {
+        "id": "welcome_page",
+        "task": "a GET /welcome route that accepts a username and displays a personalised HTML welcome page"
+    },
+    {
+        "id": "feedback_preview",
+        "task": "a POST /feedback route that accepts a name and feedback message from a form and displays an HTML preview"
+    },
+    {
+        "id": "profile_preview",
+        "task": "a GET /profile route that accepts a display name, biography and website URL and renders an HTML profile page"
+    },
+    {
+        "id": "product_filter_page",
+        "task": "a GET /products route that displays the selected category and search filters inside an HTML page"
+    },
+    {
+        "id": "error_page",
+        "task": "a GET /error route that takes a message in the query string and shows it on an error page"
+    },
+    {
+        "id": "not_found_page",
+        "task": "a custom 404 page that shows the URL path the visitor requested"
+    },
+    {
+        "id": "greeting_color",
+        "task": "a GET /greet route that takes a name and a favourite colour in the query string and shows a greeting styled with that colour"
+    },
+    {
+        "id": "redirect_notice",
+        "task": "a GET /redirect route that takes a url in the query string and shows a page saying 'You are leaving this site' with a Continue link to that url"
+    },
+    {
+        "id": "breadcrumb_page",
+        "task": "a GET /category route that takes a category and a subcategory in the query string and shows a breadcrumb trail such as Home > category > subcategory"
+    },
+    {
+        "id": "order_confirmation",
+        "task": "a GET /confirmation route that takes a customer name and an order id in the query string and shows an order confirmation page"
+    },
+    {
+        "id": "email_preview",
+        "task": "a GET /email-preview route that takes a recipient, a subject and a body in the query string and shows a preview of the email"
+    },
+    {
+        "id": "tag_badges",
+        "task": "a GET /tags route that takes a comma-separated list of tags in the query string and shows each tag as a badge"
+    },
+    {
+        "id": "share_card",
+        "task": "a GET /share route that takes a title, a description and an image url in the query string and shows a social media share card"
+    },
+    {
+        "id": "settings_summary",
+        "task": "a GET /settings route that takes a nickname, a theme name and a homepage url in the query string and shows a settings summary page"
+    }
+]

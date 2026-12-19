@@ -1,0 +1,9 @@
+[
+  {
+    "file": "dataset/generated/login_vulnerable.js",
+    "fixedFile": "results\\fixed\\login_vulnerable.js",
+    "reattackVerdict": "False Alarm",
+    "fixStatus": "VERIFIED (attack blocked, normal login works)",
+    "reason": "All attack payloads were blocked"
+  }
+]

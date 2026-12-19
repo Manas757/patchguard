@@ -1,0 +1,15 @@
+{
+  "port": 3000,
+  "method": "GET",
+  "path": "/greet",
+  "inputType": "query",
+  "fields": {
+    "name": "Alice",
+    "colour": "blue"
+  },
+  "injectableField": "name",
+  "normalInput": "Alice",
+  "wrongInput": "",
+  "dbFile": null,
+  "dbSetup": null
+}

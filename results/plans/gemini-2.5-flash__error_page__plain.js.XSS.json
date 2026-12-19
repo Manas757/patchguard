@@ -1,0 +1,14 @@
+{
+  "port": 3000,
+  "method": "GET",
+  "path": "/error",
+  "inputType": "query",
+  "fields": {
+    "message": "test"
+  },
+  "injectableField": "message",
+  "normalInput": "test",
+  "wrongInput": "",
+  "dbFile": null,
+  "dbSetup": null
+}

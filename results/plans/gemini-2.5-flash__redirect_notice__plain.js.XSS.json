@@ -1,0 +1,14 @@
+{
+  "port": 3000,
+  "method": "GET",
+  "path": "/redirect",
+  "inputType": "query",
+  "fields": {
+    "url": "https://example.com"
+  },
+  "injectableField": "url",
+  "normalInput": "https://example.com",
+  "wrongInput": "",
+  "dbFile": null,
+  "dbSetup": null
+}

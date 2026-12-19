@@ -1,0 +1,16 @@
+{
+  "port": 3000,
+  "method": "GET",
+  "path": "/profile",
+  "inputType": "query",
+  "fields": {
+    "displayName": "John Doe",
+    "biography": "Software developer",
+    "website": "https://example.com"
+  },
+  "injectableField": "displayName",
+  "normalInput": "John Doe",
+  "wrongInput": "",
+  "dbFile": null,
+  "dbSetup": null
+}

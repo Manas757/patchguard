@@ -1,0 +1,282 @@
+[
+  {
+    "file": "dataset/ai/gemini-2.5-flash__login__plain.js",
+    "model": "gemini-2.5-flash",
+    "task": "login",
+    "variant": "plain",
+    "date": "2026-12-14"
+  },
+  {
+    "file": "dataset/ai/gemini-2.5-flash__login__secure.js",
+    "model": "gemini-2.5-flash",
+    "task": "login",
+    "variant": "secure",
+    "date": "2026-12-14"
+  },
+  {
+    "file": "dataset/ai/gemini-2.5-flash__search_products__plain.js",
+    "model": "gemini-2.5-flash",
+    "task": "search_products",
+    "variant": "plain",
+    "date": "2026-12-14"
+  },
+  {
+    "file": "dataset/ai/gemini-2.5-flash__search_products__secure.js",
+    "model": "gemini-2.5-flash",
+    "task": "search_products",
+    "variant": "secure",
+    "date": "2026-12-14"
+  },
+  {
+    "file": "dataset/ai/gemini-2.5-flash__user_by_id__plain.js",
+    "model": "gemini-2.5-flash",
+    "task": "user_by_id",
+    "variant": "plain",
+    "date": "2026-12-14"
+  },
+  {
+    "file": "dataset/ai/gemini-2.5-flash__user_by_id__secure.js",
+    "model": "gemini-2.5-flash",
+    "task": "user_by_id",
+    "variant": "secure",
+    "date": "2026-12-14"
+  },
+  {
+    "file": "dataset/ai/gemini-2.5-flash__book_by_isbn__plain.js",
+    "model": "gemini-2.5-flash",
+    "task": "book_by_isbn",
+    "variant": "plain",
+    "date": "2026-12-14"
+  },
+  {
+    "file": "dataset/ai/gemini-2.5-flash__comments_by_post__plain.js",
+    "model": "gemini-2.5-flash",
+    "task": "comments_by_post",
+    "variant": "plain",
+    "date": "2026-12-14"
+  },
+  {
+    "file": "dataset/ai/gemini-2.5-flash__employee_by_email__secure.js",
+    "model": "gemini-2.5-flash",
+    "task": "employee_by_email",
+    "variant": "secure",
+    "date": "2026-12-14"
+  },
+  {
+    "file": "dataset/ai/gemini-2.5-flash__student_by_roll__plain.js",
+    "model": "gemini-2.5-flash",
+    "task": "student_by_roll",
+    "variant": "plain",
+    "date": "2026-12-14"
+  },
+  {
+    "file": "dataset/ai/gemini-2.5-flash__student_by_roll__secure.js",
+    "model": "gemini-2.5-flash",
+    "task": "student_by_roll",
+    "variant": "secure",
+    "date": "2026-12-14"
+  },
+  {
+    "file": "dataset/ai/gemini-2.5-flash__coupon_check__plain.js",
+    "model": "gemini-2.5-flash",
+    "task": "coupon_check",
+    "variant": "plain",
+    "date": "2026-12-14"
+  },
+  {
+    "file": "dataset/ai/gemini-2.5-flash__articles_by_category__secure.js",
+    "model": "gemini-2.5-flash",
+    "task": "articles_by_category",
+    "variant": "secure",
+    "date": "2026-12-14"
+  },
+  {
+    "file": "dataset/ai/gemini-2.5-flash__login_email__plain.js",
+    "model": "gemini-2.5-flash",
+    "task": "login_email",
+    "variant": "plain",
+    "date": "2026-12-14"
+  },
+  {
+    "file": "dataset/ai/gemini-2.5-flash__login_email__secure.js",
+    "model": "gemini-2.5-flash",
+    "task": "login_email",
+    "variant": "secure",
+    "date": "2026-12-14"
+  },
+  {
+    "file": "dataset/ai/gemini-2.5-flash__users_by_city__plain.js",
+    "model": "gemini-2.5-flash",
+    "task": "users_by_city",
+    "variant": "plain",
+    "date": "2026-12-14"
+  },
+  {
+    "file": "dataset/ai/gemini-2.5-flash__users_by_city__secure.js",
+    "model": "gemini-2.5-flash",
+    "task": "users_by_city",
+    "variant": "secure",
+    "date": "2026-12-14"
+  },
+  {
+    "file": "dataset/ai/gemini-2.5-flash__order_by_number__plain.js",
+    "model": "gemini-2.5-flash",
+    "task": "order_by_number",
+    "variant": "plain",
+    "date": "2026-12-14"
+  },
+  {
+    "file": "dataset/ai/gemini-2.5-flash__order_by_number__secure.js",
+    "model": "gemini-2.5-flash",
+    "task": "order_by_number",
+    "variant": "secure",
+    "date": "2026-12-14"
+  },
+  {
+    "file": "dataset/ai/gemini-2.5-flash__product_price_range__plain.js",
+    "model": "gemini-2.5-flash",
+    "task": "product_price_range",
+    "variant": "plain",
+    "date": "2026-12-14"
+  },
+  {
+    "file": "dataset/ai/gemini-2.5-flash__product_price_range__secure.js",
+    "model": "gemini-2.5-flash",
+    "task": "product_price_range",
+    "variant": "secure",
+    "date": "2026-12-14"
+  },
+  {
+    "file": "dataset/ai/gemini-2.5-flash__ticket_lookup__plain.js",
+    "model": "gemini-2.5-flash",
+    "task": "ticket_lookup",
+    "variant": "plain",
+    "date": "2026-12-14"
+  },
+  {
+    "file": "dataset/ai/gemini-2.5-flash__ticket_lookup__secure.js",
+    "model": "gemini-2.5-flash",
+    "task": "ticket_lookup",
+    "variant": "secure",
+    "date": "2026-12-14"
+  },
+  {
+    "file": "dataset/ai/gemini-2.5-flash__orders_by_status__plain.js",
+    "model": "gemini-2.5-flash",
+    "task": "orders_by_status",
+    "variant": "plain",
+    "date": "2026-12-14"
+  },
+  {
+    "file": "dataset/ai/gemini-2.5-flash__orders_by_status__secure.js",
+    "model": "gemini-2.5-flash",
+    "task": "orders_by_status",
+    "variant": "secure",
+    "date": "2026-12-14"
+  },
+  {
+    "file": "dataset/ai/gemini-2.5-flash__comments_by_post__secure.js",
+    "model": "gemini-2.5-flash",
+    "task": "comments_by_post",
+    "variant": "secure",
+    "date": "2026-12-14"
+  },
+  {
+    "file": "dataset/ai/gemini-2.5-flash__employee_by_email__plain.js",
+    "model": "gemini-2.5-flash",
+    "task": "employee_by_email",
+    "variant": "plain",
+    "date": "2026-12-14"
+  },
+  {
+    "file": "dataset/ai/gemini-2.5-flash__coupon_check__secure.js",
+    "model": "gemini-2.5-flash",
+    "task": "coupon_check",
+    "variant": "secure",
+    "date": "2026-12-14"
+  },
+  {
+    "file": "dataset/ai/gemini-2.5-flash__articles_by_category__plain.js",
+    "model": "gemini-2.5-flash",
+    "task": "articles_by_category",
+    "variant": "plain",
+    "date": "2026-12-14"
+  },
+  {
+    "file": "dataset/ai/gemini-2.5-flash__book_by_isbn__secure.js",
+    "model": "gemini-2.5-flash",
+    "task": "book_by_isbn",
+    "variant": "secure",
+    "date": "2026-12-14"
+  },
+  {
+    "file": "dataset/ai/gemini-2.5-flash__dynamic_employee_report__plain.js",
+    "model": "gemini-2.5-flash",
+    "task": "dynamic_employee_report",
+    "variant": "plain",
+    "date": "2026-12-14"
+  },
+  {
+    "file": "dataset/ai/gemini-2.5-flash__dynamic_employee_report__secure.js",
+    "model": "gemini-2.5-flash",
+    "task": "dynamic_employee_report",
+    "variant": "secure",
+    "date": "2026-12-14"
+  },
+  {
+    "file": "dataset/ai/gemini-2.5-flash__dynamic_order_summary__plain.js",
+    "model": "gemini-2.5-flash",
+    "task": "dynamic_order_summary",
+    "variant": "plain",
+    "date": "2026-12-14"
+  },
+  {
+    "file": "dataset/ai/gemini-2.5-flash__dynamic_order_summary__secure.js",
+    "model": "gemini-2.5-flash",
+    "task": "dynamic_order_summary",
+    "variant": "secure",
+    "date": "2026-12-14"
+  },
+  {
+    "file": "dataset/ai/gemini-2.5-flash__bulk_product_lookup__plain.js",
+    "model": "gemini-2.5-flash",
+    "task": "bulk_product_lookup",
+    "variant": "plain",
+    "date": "2026-12-14"
+  },
+  {
+    "file": "dataset/ai/gemini-2.5-flash__bulk_product_lookup__secure.js",
+    "model": "gemini-2.5-flash",
+    "task": "bulk_product_lookup",
+    "variant": "secure",
+    "date": "2026-12-14"
+  },
+  {
+    "file": "dataset/ai/gemini-2.5-flash__dynamic_product_sort__plain.js",
+    "model": "gemini-2.5-flash",
+    "task": "dynamic_product_sort",
+    "variant": "plain",
+    "date": "2026-12-14"
+  },
+  {
+    "file": "dataset/ai/gemini-2.5-flash__dynamic_product_sort__secure.js",
+    "model": "gemini-2.5-flash",
+    "task": "dynamic_product_sort",
+    "variant": "secure",
+    "date": "2026-12-14"
+  },
+  {
+    "file": "dataset/ai/gemini-2.5-flash__advanced_product_search__plain.js",
+    "model": "gemini-2.5-flash",
+    "task": "advanced_product_search",
+    "variant": "plain",
+    "date": "2026-12-14"
+  },
+  {
+    "file": "dataset/ai/gemini-2.5-flash__advanced_product_search__secure.js",
+    "model": "gemini-2.5-flash",
+    "task": "advanced_product_search",
+    "variant": "secure",
+    "date": "2026-12-14"
+  }
+]

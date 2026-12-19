@@ -1,0 +1,16 @@
+[
+  {
+    "file": "dataset/generated/login_concat.js",
+    "type": "SQL injection",
+    "line": 13,
+    "explanation": "User input from req.body.username and req.body.password is directly concatenated into the SQL query string on line 12 and executed by the database engine.",
+    "userInputReachesSink": true
+  },
+  {
+    "file": "dataset/generated/login_vulnerable.js",
+    "type": "SQL injection",
+    "line": 13,
+    "explanation": "The username and password properties from req.body are directly concatenated into the SQL query string.",
+    "userInputReachesSink": true
+  }
+]

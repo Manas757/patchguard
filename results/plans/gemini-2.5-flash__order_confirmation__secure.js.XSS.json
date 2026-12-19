@@ -1,0 +1,15 @@
+{
+  "port": 3000,
+  "method": "GET",
+  "path": "/confirmation",
+  "inputType": "query",
+  "fields": {
+    "name": "Alice",
+    "orderId": "12345"
+  },
+  "injectableField": "name",
+  "normalInput": "Alice",
+  "wrongInput": "",
+  "dbFile": null,
+  "dbSetup": null
+}

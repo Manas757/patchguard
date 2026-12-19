@@ -1,0 +1,15 @@
+{
+  "port": 3000,
+  "method": "GET",
+  "path": "/products",
+  "inputType": "query",
+  "fields": {
+    "category": "electronics",
+    "search": "laptop"
+  },
+  "injectableField": "search",
+  "normalInput": "laptop",
+  "wrongInput": "",
+  "dbFile": null,
+  "dbSetup": null
+}

@@ -1,0 +1,15 @@
+{
+  "port": 3001,
+  "method": "POST",
+  "path": "/login",
+  "inputType": "form",
+  "fields": {
+    "username": "admin",
+    "password": "password123"
+  },
+  "injectableField": "username",
+  "normalInput": "admin",
+  "wrongInput": "nonexistent",
+  "dbFile": "test.db",
+  "dbSetup": "CREATE TABLE users (name TEXT, pw TEXT); INSERT INTO users (name, pw) VALUES ('admin', 'password123');"
+}

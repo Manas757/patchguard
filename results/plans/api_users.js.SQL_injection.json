@@ -1,0 +1,14 @@
+{
+  "port": 5000,
+  "method": "GET",
+  "path": "/api/users/:id",
+  "inputType": "path",
+  "fields": {
+    "id": "1"
+  },
+  "injectableField": "id",
+  "normalInput": "1",
+  "wrongInput": "9999",
+  "dbFile": "shop.db",
+  "dbSetup": "CREATE TABLE users (id INTEGER PRIMARY KEY, name TEXT, email TEXT); INSERT INTO users (id, name, email) VALUES (1, 'Alice', 'alice@example.com');"
+}

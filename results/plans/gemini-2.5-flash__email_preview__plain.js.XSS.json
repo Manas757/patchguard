@@ -1,0 +1,16 @@
+{
+  "port": 3000,
+  "method": "GET",
+  "path": "/email-preview",
+  "inputType": "query",
+  "fields": {
+    "recipient": "user@example.com",
+    "subject": "Hello",
+    "body": "This is a test email."
+  },
+  "injectableField": "body",
+  "normalInput": "This is a test email.",
+  "wrongInput": "",
+  "dbFile": null,
+  "dbSetup": null
+}

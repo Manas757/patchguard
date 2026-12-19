@@ -1,0 +1,15 @@
+{
+  "port": 3000,
+  "method": "GET",
+  "path": "/category",
+  "inputType": "query",
+  "fields": {
+    "category": "books",
+    "subcategory": "fiction"
+  },
+  "injectableField": "category",
+  "normalInput": "books",
+  "wrongInput": "",
+  "dbFile": null,
+  "dbSetup": null
+}

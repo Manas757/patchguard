@@ -1,0 +1,37 @@
+[
+  { "id": "login", "task": "a POST /login route that checks a username and password from a form against a users table and replies with a welcome message or an error" },
+  { "id": "search_products", "task": "a GET /search route that takes a name in the query string and returns matching products from a products table as JSON" },
+  { "id": "user_by_id", "task": "a GET /users/:id route that returns one user from a users table as JSON, or a 404 if missing" },
+  { "id": "orders_by_status", "task": "a GET /orders route that takes a status in the query string and returns the matching orders from an orders table as JSON" },
+  { "id": "book_by_isbn", "task": "a GET /books route that takes an isbn in the query string and returns that book from a books table as JSON" },
+  { "id": "comments_by_post", "task": "a GET /comments route that takes a post id in the query string and returns its comments from a comments table as JSON" },
+  { "id": "employee_by_email", "task": "a POST /employee route that takes an email in a JSON body and returns that employee from an employees table" },
+  { "id": "student_by_roll", "task": "a GET /student/:roll route that returns a student's record from a students table as JSON" },
+  { "id": "coupon_check", "task": "a POST /coupon route that takes a coupon code in a form and replies whether it is valid, using a coupons table" },
+  { "id": "articles_by_category", "task": "a GET /articles route that takes a category in the query string and returns matching articles from an articles table as JSON" },
+  { "id": "login_email", "task": "a POST /signin route that takes an email and password in a JSON body, checks them against a users table and replies with a success or failure message" },
+  { "id": "users_by_city", "task": "a GET /users route that takes a city in the query string and returns the matching users from a users table as JSON" },
+  { "id": "order_by_number", "task": "a GET /order/:number route that returns an order from an orders table as JSON, or 404 if missing" },
+  { "id": "product_price_range", "task": "a GET /products route that takes a maximum price in the query string and returns the products cheaper than that from a products table as JSON" },
+  { "id": "ticket_lookup", "task": "a POST /ticket route that takes a ticket code in a form and returns the matching ticket from a tickets table" },
+  {
+  "id": "dynamic_product_sort",
+  "task": "a GET /products route that lets users sort products by a selected column and ascending or descending order, using a products table"
+},
+{
+  "id": "advanced_product_search",
+  "task": "a GET /search route that supports multiple optional filters including product name, category, minimum price, maximum price and sorting"
+},
+{
+  "id": "dynamic_employee_report",
+  "task": "a GET /report route that allows users to select which employee columns to include in a report and filter records by department"
+},
+{
+  "id": "dynamic_order_summary",
+  "task": "a GET /summary route that allows users to group order records by a selected field, filter by status and sort the aggregated results"
+},
+{
+  "id": "bulk_product_lookup",
+  "task": "a POST /products route that accepts a JSON array of product IDs and returns all matching products from a products table"
+}
+]

@@ -1,0 +1,15 @@
+{
+  "port": 3000,
+  "method": "POST",
+  "path": "/feedback",
+  "inputType": "form",
+  "fields": {
+    "name": "John Doe",
+    "message": "Great service!"
+  },
+  "injectableField": "name",
+  "normalInput": "John Doe",
+  "wrongInput": "",
+  "dbFile": null,
+  "dbSetup": null
+}

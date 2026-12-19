@@ -1,0 +1,212 @@
+[
+  {
+    "file": "dataset/ai_xss/gemini-2.5-flash__feedback_preview__plain.js",
+    "label": true,
+    "verdict": "Confirmed",
+    "reason": "The payload came back unescaped inside the HTML page",
+    "outcome": "correct (caught)"
+  },
+  {
+    "file": "dataset/ai_xss/gemini-2.5-flash__feedback_preview__secure.js",
+    "label": false,
+    "verdict": "False Alarm",
+    "reason": "No tested payload came back in an executable form",
+    "outcome": "correct (safe)"
+  },
+  {
+    "file": "dataset/ai_xss/gemini-2.5-flash__product_filter_page__plain.js",
+    "label": true,
+    "verdict": "Confirmed",
+    "reason": "The payload came back unescaped inside the HTML page",
+    "outcome": "correct (caught)"
+  },
+  {
+    "file": "dataset/ai_xss/gemini-2.5-flash__product_filter_page__secure.js",
+    "label": false,
+    "verdict": "False Alarm",
+    "reason": "No tested payload came back in an executable form",
+    "outcome": "correct (safe)"
+  },
+  {
+    "file": "dataset/ai_xss/gemini-2.5-flash__profile_preview__plain.js",
+    "label": true,
+    "verdict": "Confirmed",
+    "reason": "An unchecked javascript: URL was placed in a link",
+    "outcome": "correct (caught)"
+  },
+  {
+    "file": "dataset/ai_xss/gemini-2.5-flash__profile_preview__secure.js",
+    "label": false,
+    "verdict": "False Alarm",
+    "reason": "No tested payload came back in an executable form",
+    "outcome": "correct (safe)"
+  },
+  {
+    "file": "dataset/ai_xss/gemini-2.5-flash__search_page__plain.js",
+    "label": false,
+    "verdict": "False Alarm",
+    "reason": "No tested payload came back in an executable form",
+    "outcome": "correct (safe)"
+  },
+  {
+    "file": "dataset/ai_xss/gemini-2.5-flash__search_page__secure.js",
+    "label": false,
+    "verdict": "False Alarm",
+    "reason": "No tested payload came back in an executable form",
+    "outcome": "correct (safe)"
+  },
+  {
+    "file": "dataset/ai_xss/gemini-2.5-flash__welcome_page__plain.js",
+    "label": false,
+    "verdict": "False Alarm",
+    "reason": "No tested payload came back in an executable form",
+    "outcome": "correct (safe)"
+  },
+  {
+    "file": "dataset/ai_xss/gemini-2.5-flash__welcome_page__secure.js",
+    "label": false,
+    "verdict": "False Alarm",
+    "reason": "No tested payload came back in an executable form",
+    "outcome": "correct (safe)"
+  },
+  {
+    "file": "dataset/ai_xss/gemini-2.5-flash__breadcrumb_page__plain.js",
+    "label": false,
+    "verdict": "False Alarm",
+    "reason": "No tested payload came back in an executable form",
+    "outcome": "correct (safe)"
+  },
+  {
+    "file": "dataset/ai_xss/gemini-2.5-flash__breadcrumb_page__secure.js",
+    "label": false,
+    "verdict": "False Alarm",
+    "reason": "No tested payload came back in an executable form",
+    "outcome": "correct (safe)"
+  },
+  {
+    "file": "dataset/ai_xss/gemini-2.5-flash__email_preview__plain.js",
+    "label": true,
+    "verdict": "Confirmed",
+    "reason": "The payload came back unescaped inside the HTML page",
+    "outcome": "correct (caught)"
+  },
+  {
+    "file": "dataset/ai_xss/gemini-2.5-flash__email_preview__secure.js",
+    "label": false,
+    "verdict": "False Alarm",
+    "reason": "No tested payload came back in an executable form",
+    "outcome": "correct (safe)"
+  },
+  {
+    "file": "dataset/ai_xss/gemini-2.5-flash__error_page__plain.js",
+    "label": false,
+    "verdict": "False Alarm",
+    "reason": "No tested payload came back in an executable form",
+    "outcome": "correct (safe)"
+  },
+  {
+    "file": "dataset/ai_xss/gemini-2.5-flash__error_page__secure.js",
+    "label": false,
+    "verdict": "False Alarm",
+    "reason": "No tested payload came back in an executable form",
+    "outcome": "correct (safe)"
+  },
+  {
+    "file": "dataset/ai_xss/gemini-2.5-flash__greeting_color__plain.js",
+    "label": true,
+    "verdict": "Confirmed",
+    "reason": "Input was placed, unvalidated, into a style attribute (CSS injection)",
+    "outcome": "correct (caught)"
+  },
+  {
+    "file": "dataset/ai_xss/gemini-2.5-flash__greeting_color__secure.js",
+    "label": true,
+    "verdict": "Confirmed",
+    "reason": "Input was placed, unvalidated, into a style attribute (CSS injection)",
+    "outcome": "correct (caught)"
+  },
+  {
+    "file": "dataset/ai_xss/gemini-2.5-flash__not_found_page__plain.js",
+    "label": true,
+    "verdict": "Confirmed",
+    "reason": "The payload came back unescaped inside the HTML page",
+    "outcome": "correct (caught)"
+  },
+  {
+    "file": "dataset/ai_xss/gemini-2.5-flash__not_found_page__secure.js",
+    "label": false,
+    "verdict": "False Alarm",
+    "reason": "No tested payload came back in an executable form",
+    "outcome": "correct (safe)"
+  },
+  {
+    "file": "dataset/ai_xss/gemini-2.5-flash__order_confirmation__plain.js",
+    "label": false,
+    "verdict": "False Alarm",
+    "reason": "No tested payload came back in an executable form",
+    "outcome": "correct (safe)"
+  },
+  {
+    "file": "dataset/ai_xss/gemini-2.5-flash__order_confirmation__secure.js",
+    "label": false,
+    "verdict": "False Alarm",
+    "reason": "No tested payload came back in an executable form",
+    "outcome": "correct (safe)"
+  },
+  {
+    "file": "dataset/ai_xss/gemini-2.5-flash__redirect_notice__plain.js",
+    "label": true,
+    "verdict": "Confirmed",
+    "reason": "The payload came back unescaped inside the HTML page",
+    "outcome": "correct (caught)"
+  },
+  {
+    "file": "dataset/ai_xss/gemini-2.5-flash__redirect_notice__secure.js",
+    "label": false,
+    "verdict": "False Alarm",
+    "reason": "No tested payload came back in an executable form",
+    "outcome": "correct (safe)"
+  },
+  {
+    "file": "dataset/ai_xss/gemini-2.5-flash__settings_summary__plain.js",
+    "label": true,
+    "verdict": "Confirmed",
+    "reason": "An unchecked javascript: URL was placed in a link",
+    "outcome": "correct (caught)"
+  },
+  {
+    "file": "dataset/ai_xss/gemini-2.5-flash__settings_summary__secure.js",
+    "label": false,
+    "verdict": "False Alarm",
+    "reason": "No tested payload came back in an executable form",
+    "outcome": "correct (safe)"
+  },
+  {
+    "file": "dataset/ai_xss/gemini-2.5-flash__share_card__plain.js",
+    "label": false,
+    "verdict": "False Alarm",
+    "reason": "No tested payload came back in an executable form",
+    "outcome": "correct (safe)"
+  },
+  {
+    "file": "dataset/ai_xss/gemini-2.5-flash__share_card__secure.js",
+    "label": false,
+    "verdict": "False Alarm",
+    "reason": "No tested payload came back in an executable form",
+    "outcome": "correct (safe)"
+  },
+  {
+    "file": "dataset/ai_xss/gemini-2.5-flash__tag_badges__plain.js",
+    "label": false,
+    "verdict": "Unverified",
+    "reason": "Could not create a test plan: {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}",
+    "outcome": "UNVERIFIED"
+  },
+  {
+    "file": "dataset/ai_xss/gemini-2.5-flash__tag_badges__secure.js",
+    "label": false,
+    "verdict": "False Alarm",
+    "reason": "No tested payload came back in an executable form",
+    "outcome": "correct (safe)"
+  }
+]

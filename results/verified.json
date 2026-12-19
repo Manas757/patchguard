@@ -1,0 +1,47 @@
+[
+  {
+    "file": "dataset/generated/login_vulnerable.js",
+    "line": 12,
+    "rule": "pipeline.sqli-template-literal",
+    "message": "User input is placed directly into a SQL query string (possible SQL injection)",
+    "variables": [
+      {
+        "name": "username",
+        "source": "req.body",
+        "sourceLine": 9,
+        "cleaned": false
+      },
+      {
+        "name": "password",
+        "source": "req.body",
+        "sourceLine": 9,
+        "cleaned": false
+      }
+    ],
+    "reachable": true,
+    "foundBy": [
+      "Semgrep",
+      "LLM"
+    ],
+    "explanation": "The username and password properties from req.body are directly concatenated into the SQL query string.",
+    "verdict": "Confirmed",
+    "payload": "' OR '1'='1' --",
+    "response": "Welcome",
+    "reason": "Attack payload logged in without a valid password"
+  },
+  {
+    "file": "dataset/generated/login_concat.js",
+    "line": 13,
+    "rule": "llm-review",
+    "message": "User input from req.body.username and req.body.password is directly concatenated into the SQL query string on line 12 and executed by the database engine.",
+    "explanation": "User input from req.body.username and req.body.password is directly concatenated into the SQL query string on line 12 and executed by the database engine.",
+    "reachable": true,
+    "foundBy": [
+      "LLM"
+    ],
+    "verdict": "Confirmed",
+    "payload": "' OR '1'='1' --",
+    "response": "Welcome",
+    "reason": "Attack payload logged in without a valid password"
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "port": 3000,
+  "method": "GET",
+  "path": "/search",
+  "inputType": "query",
+  "fields": {
+    "q": "test"
+  },
+  "injectableField": "q",
+  "normalInput": "test",
+  "wrongInput": "",
+  "dbFile": null,
+  "dbSetup": null
+}

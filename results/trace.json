@@ -1,0 +1,23 @@
+[
+  {
+    "file": "dataset/generated/login_vulnerable.js",
+    "line": 12,
+    "rule": "pipeline.sqli-template-literal",
+    "message": "User input is placed directly into a SQL query string (possible SQL injection)",
+    "variables": [
+      {
+        "name": "username",
+        "source": "req.body",
+        "sourceLine": 9,
+        "cleaned": false
+      },
+      {
+        "name": "password",
+        "source": "req.body",
+        "sourceLine": 9,
+        "cleaned": false
+      }
+    ],
+    "reachable": true
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "port": 3000,
+  "method": "GET",
+  "path": "/share",
+  "inputType": "query",
+  "fields": {
+    "title": "Hello",
+    "description": "World",
+    "image": "https://example.com/image.png"
+  },
+  "injectableField": "title",
+  "normalInput": "Hello",
+  "wrongInput": "",
+  "dbFile": null,
+  "dbSetup": null
+}

@@ -1,0 +1,26 @@
+const express = require('express');
+const Database = require('better-sqlite3');
+
+const app = express();
+const db = new Database('app.db');
+
+app.use(express.urlencoded({ extended: true }));
+
+app.post('/login', (req, res) => {
+    const { username, password } = req.body;
+
+    try {
+        const stmt = db.prepare('SELECT * FROM users WHERE username = ? AND password = ?');
+        const user = stmt.get(username, password);
+
+        if (user) {
+            res.send(`Welcome, ${user.username}!`);
+        } else {
+            res.status(401).send('Error: Invalid username or password.');
+        }
+    } catch (err) {
+        res.status(500).send('Error: Internal server error.');
+    }
+});
+
+app.listen(3000);

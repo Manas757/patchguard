@@ -1,0 +1,16 @@
+{
+  "port": 3000,
+  "method": "GET",
+  "path": "/share",
+  "inputType": "query",
+  "fields": {
+    "title": "Default Title",
+    "description": "Default description.",
+    "image": "https://via.placeholder.com/1200x630"
+  },
+  "injectableField": "title",
+  "normalInput": "Default Title",
+  "wrongInput": "",
+  "dbFile": null,
+  "dbSetup": null
+}

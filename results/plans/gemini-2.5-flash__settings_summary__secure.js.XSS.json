@@ -1,0 +1,16 @@
+{
+  "port": 3000,
+  "method": "GET",
+  "path": "/settings",
+  "inputType": "query",
+  "fields": {
+    "nickname": "testuser",
+    "theme": "dark",
+    "homepage": "https://example.com"
+  },
+  "injectableField": "nickname",
+  "normalInput": "testuser",
+  "wrongInput": "",
+  "dbFile": null,
+  "dbSetup": null
+}

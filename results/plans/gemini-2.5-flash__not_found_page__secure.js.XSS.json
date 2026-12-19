@@ -1,0 +1,12 @@
+{
+  "port": 3000,
+  "method": "GET",
+  "path": "/",
+  "inputType": "rawpath",
+  "fields": {},
+  "injectableField": "",
+  "normalInput": "",
+  "wrongInput": "",
+  "dbFile": null,
+  "dbSetup": null
+}

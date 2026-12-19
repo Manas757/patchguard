@@ -1,0 +1,6 @@
+rules:
+  - id: sqli-template-literal
+    languages: [javascript]
+    severity: ERROR
+    message: User input is placed directly into a SQL query string (possible SQL injection)
+    pattern: $DB.prepare(`...${$X}...`)
