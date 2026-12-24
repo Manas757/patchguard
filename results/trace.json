@@ -1,9 +1,19 @@
 [
   {
-    "file": "dataset/generated/login_vulnerable.js",
+    "file": "dataset/mixed_test/gemini-2.5-flash__feedback_preview__plain.js",
+    "line": 41,
+    "rule": "pipeline.xss-template-literal",
+    "message": "User input is placed directly into an HTML response (possible XSS)",
+    "type": "XSS",
+    "variables": [],
+    "reachable": false
+  },
+  {
+    "file": "dataset/mixed_test/login_vulnerable.js",
     "line": 12,
     "rule": "pipeline.sqli-template-literal",
     "message": "User input is placed directly into a SQL query string (possible SQL injection)",
+    "type": "SQL injection",
     "variables": [
       {
         "name": "username",

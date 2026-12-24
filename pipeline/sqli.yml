@@ -4,3 +4,33 @@ rules:
     severity: ERROR
     message: User input is placed directly into a SQL query string (possible SQL injection)
     pattern: $DB.prepare(`...${$X}...`)
+
+  - id: sqli-concat
+    languages: [javascript]
+    severity: ERROR
+    message: User input is placed directly into a SQL query string via concatenation (possible SQL injection)
+    patterns:
+      - pattern-either:
+          - pattern: $DB.prepare("..." + $X + "...")
+          - pattern: $DB.exec("..." + $X + "...")
+
+  - id: xss-template-literal
+    languages: [javascript]
+    severity: ERROR
+    message: User input is placed directly into an HTML response (possible XSS)
+    pattern-either:
+      - pattern: res.send(`...${$X}...`)
+      - pattern: res.send("..." + $X + "...")
+
+  - id: cmd-exec-template-literal
+    languages: [javascript]
+    severity: ERROR
+    message: User input is placed directly into a shell command (possible command injection)
+    patterns:
+      - pattern-either:
+          - pattern: exec(`...${$X}...`)
+          - pattern: $CP.exec(`...${$X}...`)
+          - pattern: exec("..." + $X + "...")
+          - pattern: $CP.exec("..." + $X + "...")
+          - pattern: execSync(`...${$X}...`)
+          - pattern: $CP.execSync(`...${$X}...`)

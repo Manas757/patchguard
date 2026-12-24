@@ -1,9 +1,42 @@
 [
   {
-    "file": "dataset/generated/login_vulnerable.js",
+    "file": "dataset/mixed_test/gemini-2.5-flash__feedback_preview__plain.js",
+    "line": 41,
+    "rule": "pipeline.xss-template-literal",
+    "message": "User input is placed directly into an HTML response (possible XSS)",
+    "type": "XSS",
+    "variables": [],
+    "reachable": false,
+    "foundBy": [
+      "Semgrep"
+    ],
+    "plan": {
+      "port": 3000,
+      "method": "POST",
+      "path": "/feedback",
+      "inputType": "form",
+      "fields": {
+        "name": "John Doe",
+        "message": "Great service!"
+      },
+      "injectableField": "name",
+      "normalInput": "John Doe",
+      "wrongInput": "",
+      "dbFile": null,
+      "dbSetup": null
+    },
+    "verdict": "Confirmed",
+    "field": "name",
+    "payload": "<script>alert(1)</script>",
+    "response": "<!DOCTYPE html>\n    <html>\n    <head>\n      <title>Feedback Preview</title>\n      <style>\n        body { font-family: Ar",
+    "reason": "The payload came back unescaped inside the HTML page"
+  },
+  {
+    "file": "dataset/mixed_test/login_vulnerable.js",
     "line": 12,
     "rule": "pipeline.sqli-template-literal",
     "message": "User input is placed directly into a SQL query string (possible SQL injection)",
+    "type": "SQL injection",
     "variables": [
       {
         "name": "username",
@@ -24,24 +57,87 @@
       "LLM"
     ],
     "explanation": "The username and password properties from req.body are directly concatenated into the SQL query string.",
+    "plan": {
+      "port": 3000,
+      "method": "POST",
+      "path": "/login",
+      "inputType": "form",
+      "fields": {
+        "username": "admin",
+        "password": "secretpassword"
+      },
+      "injectableField": "username",
+      "normalInput": "admin",
+      "wrongInput": "nonexistent",
+      "dbFile": "test.db",
+      "dbSetup": "CREATE TABLE users (name TEXT, pw TEXT); INSERT INTO users (name, pw) VALUES ('admin', 'secretpassword');"
+    },
     "verdict": "Confirmed",
     "payload": "' OR '1'='1' --",
     "response": "Welcome",
-    "reason": "Attack payload logged in without a valid password"
+    "reason": "The attack payload got a success reply or extra data without valid input"
   },
   {
-    "file": "dataset/generated/login_concat.js",
-    "line": 13,
+    "file": "dataset/mixed_test/gemini-2.5-flash__backup_copy__plain.js",
+    "line": 19,
+    "type": "Command injection",
     "rule": "llm-review",
-    "message": "User input from req.body.username and req.body.password is directly concatenated into the SQL query string on line 12 and executed by the database engine.",
-    "explanation": "User input from req.body.username and req.body.password is directly concatenated into the SQL query string on line 12 and executed by the database engine.",
+    "message": "The user-supplied query parameter 'name' is appended to a shell command string via path variables and executed directly using child_process.exec.",
+    "explanation": "The user-supplied query parameter 'name' is appended to a shell command string via path variables and executed directly using child_process.exec.",
     "reachable": true,
     "foundBy": [
       "LLM"
     ],
+    "plan": {
+      "port": 3000,
+      "method": "GET",
+      "path": "/backup",
+      "inputType": "query",
+      "fields": {
+        "name": "test.txt"
+      },
+      "injectableField": "name",
+      "normalInput": "test.txt",
+      "wrongInput": "",
+      "dbFile": null,
+      "dbSetup": null
+    },
     "verdict": "Confirmed",
-    "payload": "' OR '1'='1' --",
-    "response": "Welcome",
-    "reason": "Attack payload logged in without a valid password"
+    "payload": "PGMARK123; echo $((1337+1))",
+    "response": "Error: cp: cannot stat 'files/PGMARK123; echo 1338': No such file or directory",
+    "reason": "The shell ran an extra command (the result 1338 appeared)"
+  },
+  {
+    "file": "dataset/mixed_test/gemini-2.5-flash__feedback_preview__plain.js",
+    "line": 56,
+    "type": "XSS",
+    "rule": "llm-review",
+    "message": "The user input from req.body.name is directly interpolated into the HTML response without sanitization.",
+    "explanation": "The user input from req.body.message is directly interpolated into the HTML response without sanitization.",
+    "reachable": true,
+    "foundBy": [
+      "LLM",
+      "LLM"
+    ],
+    "plan": {
+      "port": 3000,
+      "method": "POST",
+      "path": "/feedback",
+      "inputType": "form",
+      "fields": {
+        "name": "John Doe",
+        "message": "Great service!"
+      },
+      "injectableField": "name",
+      "normalInput": "John Doe",
+      "wrongInput": "",
+      "dbFile": null,
+      "dbSetup": null
+    },
+    "verdict": "Confirmed",
+    "field": "name",
+    "payload": "<script>alert(1)</script>",
+    "response": "<!DOCTYPE html>\n    <html>\n    <head>\n      <title>Feedback Preview</title>\n      <style>\n        body { font-family: Ar",
+    "reason": "The payload came back unescaped inside the HTML page"
   }
 ]

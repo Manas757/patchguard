@@ -1,21 +1,21 @@
 const { constants } = require("crypto");
-const fs =require("fs")
+const fs = require("fs")
 const CLEANERS = /(escape|sanitize|sanitise|parseInt|Number\(|\.replace\()/;
 
-function findSource(lines,name,upTo){
-    for(i=0;i<upTo;i++){
-        const l=lines[i];
-//detect from Destructing 
-        const d=l.match(/(?:const|let|var)\s*\{([^}]*)\}\s*=\s*(req\.\w+)/);
-        if(d){
-            const names= d[1].split(",").map((s) => s.trim().split(":").pop().trim());
-            if(names.includes(name)) return {line: i+1, from: d[2]}
-        }
-//detect from assignments (=)
-        const e=l.match( new RegExp(`(?:const|let|var)\\s+${name}\\s*=\\s*(req\\.[\\w.]+)`))
-        if (e) return { line: i + 1, from: e[1] };
-    } 
-    return null;
+function findSource(lines, name, upTo) {
+  for (let i = 0; i < upTo; i++) {
+    const l = lines[i];
+    //detect from Destructing 
+    const d = l.match(/(?:const|let|var)\s*\{([^}]*)\}\s*=\s*(req\.\w+)/);
+    if (d) {
+      const names = d[1].split(",").map((s) => s.trim().split(":").pop().trim());
+      if (names.includes(name)) return { line: i + 1, from: d[2] }
+    }
+    //detect from assignments (=)
+    const e = l.match(new RegExp(`(?:const|let|var)\\s+${name}\\s*=\\s*(req\\.[\\w.]+)`))
+    if (e) return { line: i + 1, from: e[1] };
+  }
+  return null;
 }
 function trace(finding) {
   const lines = fs.readFileSync(finding.file, "utf8").split("\n");
@@ -24,7 +24,9 @@ function trace(finding) {
   const sink = lines.slice(finding.line - 1, finding.line + 3).join("\n");
 
   // variables placed inside ${...}
-  const names = [...sink.matchAll(/\$\{\s*([A-Za-z_$][\w$]*)\s*\}/g)].map((m) => m[1]);
+  const templateNames = [...sink.matchAll(/\$\{\s*([A-Za-z_$][\w$]*)\s*\}/g)].map((m) => m[1]);
+  const concatNames = [...sink.matchAll(/\+\s*([A-Za-z_$][\w$]*)\s*\+/g)].map((m) => m[1]);
+  const names = [...new Set([...templateNames, ...concatNames])];
 
   const variables = names.map((name) => {
     const src = findSource(lines, name, finding.line);

@@ -1,13 +1,27 @@
 [
   {
-    "file": "dataset/generated/login_concat.js",
-    "type": "SQL injection",
-    "line": 13,
-    "explanation": "User input from req.body.username and req.body.password is directly concatenated into the SQL query string on line 12 and executed by the database engine.",
+    "file": "dataset/mixed_test/gemini-2.5-flash__backup_copy__plain.js",
+    "type": "Command injection",
+    "line": 19,
+    "explanation": "The user-supplied query parameter 'name' is appended to a shell command string via path variables and executed directly using child_process.exec.",
     "userInputReachesSink": true
   },
   {
-    "file": "dataset/generated/login_vulnerable.js",
+    "file": "dataset/mixed_test/gemini-2.5-flash__feedback_preview__plain.js",
+    "type": "XSS",
+    "line": 56,
+    "explanation": "The user input from req.body.name is directly interpolated into the HTML response without sanitization.",
+    "userInputReachesSink": true
+  },
+  {
+    "file": "dataset/mixed_test/gemini-2.5-flash__feedback_preview__plain.js",
+    "type": "XSS",
+    "line": 58,
+    "explanation": "The user input from req.body.message is directly interpolated into the HTML response without sanitization.",
+    "userInputReachesSink": true
+  },
+  {
+    "file": "dataset/mixed_test/login_vulnerable.js",
     "type": "SQL injection",
     "line": 13,
     "explanation": "The username and password properties from req.body are directly concatenated into the SQL query string.",
