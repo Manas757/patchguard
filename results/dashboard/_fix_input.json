@@ -1,0 +1,8 @@
+[
+  {
+    "file": "results/dashboard/1798104228605/submitted.js",
+    "verdict": "Confirmed",
+    "type": "SQL injection",
+    "reason": "The attack payload got a success reply or extra data without valid input"
+  }
+]

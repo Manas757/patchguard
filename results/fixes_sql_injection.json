@@ -1,0 +1,10 @@
+[
+  {
+    "file": "results/dashboard/1798104228605/submitted.js",
+    "type": "SQL injection",
+    "fixedFile": "results\\fixed\\submitted.js",
+    "reattackVerdict": "False Alarm",
+    "fixStatus": "VERIFIED",
+    "reason": "All attack payloads were blocked"
+  }
+]
